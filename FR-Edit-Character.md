@@ -56,11 +56,11 @@ La fenêtre de modification s'ouvre avec plusieurs onglets :
 - Exemple : `Les Gardiens`, `The Brotherhood`
 
 **Serveur**
-- Serveur de jeu : Eden, Blackthorn, etc.
-- Utile si vous jouez sur plusieurs serveurs
+- Serveur de jeu : Eden
+- Utile pour identifier le serveur sur lequel vous jouez
 
 **Saison**
-- Saison actuelle : S1, S2, S3...
+- Saison actuelle : S3 (Saison en cours sur Eden)
 - Pour organiser vos personnages par période
 
 **Page** (1-5)

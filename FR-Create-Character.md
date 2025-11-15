@@ -82,14 +82,14 @@ Ces champs peuvent être laissés vides et remplis plus tard :
 - **Description** : Le niveau actuel de votre personnage
 
 #### 3.2 Saison (Optionnel)
-- **Valeur par défaut** : S1 (Saison 1)
-- **Format** : S1, S2, S3, etc.
-- **Description** : Pour organiser vos personnages par saison de jeu
-- **Utilité** : Permet de séparer les personnages de différentes périodes
+- **Valeur par défaut** : S3 (Saison en cours)
+- **Format** : S3
+- **Description** : Saison de jeu actuelle sur Eden
+- **Utilité** : Identifie la période de jeu du personnage
 
 #### 3.3 Serveur (Optionnel)
 - **Valeur par défaut** : Eden
-- **Options** : Eden, Blackthorn, ou autre
+- **Options** : Eden
 - **Description** : Le serveur sur lequel joue le personnage
 
 #### 3.4 Guilde (Optionnel)
@@ -121,7 +121,7 @@ Avant de valider, assurez-vous que :
 #### 4.3 Confirmation
 - Un message de succès s'affiche
 - Le personnage apparaît dans la liste principale
-- Le fichier JSON est créé automatiquement dans : `Characters/[Saison]/[Royaume]/[Nom].json`
+- Le fichier JSON est créé automatiquement dans : `Characters/S3/[Royaume]/[Nom].json`
 
 ---
 
@@ -140,12 +140,11 @@ Avant de valider, assurez-vous que :
 ## ❌ Erreurs Courantes
 
 ### Erreur 1 : "Un personnage nommé 'XXX' existe déjà"
-**Cause** : Un personnage avec ce nom existe déjà dans le même royaume et la même saison.
+**Cause** : Un personnage avec ce nom existe déjà dans le même royaume.
 
 **Solution** :
 1. Choisissez un nom différent
 2. OU supprimez l'ancien personnage
-3. OU changez de saison
 
 ### Erreur 2 : "Le nom ne peut pas être vide"
 **Cause** : Vous n'avez pas rempli le champ "Nom".
@@ -169,12 +168,6 @@ Pour une meilleure organisation, utilisez une convention cohérente :
 - **Par type** : `EwoTank`, `EwoHeal`, `EwoDD` (Tank, Healer, Damage Dealer)
 - **Par royaume** : `AlbEwo`, `HibEwo`, `MidEwo`
 - **Par niveau** : `Ewo50`, `Ewo20` (selon le niveau)
-
-### 📋 Organisation par Saison
-Si vous jouez sur plusieurs saisons :
-1. Créez vos personnages de la saison en cours en **S1**
-2. Lors d'une nouvelle saison, créez-les en **S2**
-3. Cela vous permet de garder l'historique
 
 ### ⬇️ Import Automatique
 Vous avez beaucoup de personnages à créer ?

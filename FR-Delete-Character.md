@@ -113,7 +113,7 @@ Cette action est irréversible.
 
 #### 4.2 Fichiers Supprimés
 Les fichiers suivants sont supprimés du disque :
-- `Characters/[Saison]/[Royaume]/[NomPersonnage].json`
+- `Characters/S3/[Royaume]/[NomPersonnage].json`
 - Tous les fichiers associés (si présents)
 
 #### 4.3 Message de Confirmation
@@ -178,21 +178,21 @@ Avant de supprimer des personnages importants :
 
 ### ✏️ Nettoyage de Personnages Obsolètes
 Pour nettoyer les anciens personnages :
-1. Triez par **Saison** pour voir les anciens personnages
-2. Triez par **Niveau** pour supprimer les personnages bas niveau
+1. Triez par **Niveau** pour supprimer les personnages bas niveau
+2. Triez par **Nom** pour organiser alphabétiquement
 3. Utilisez la **sélection multiple** pour supprimer en masse
 
 ### ⬇️ Alternative à la Suppression
 Si vous n'êtes pas sûr de vouloir supprimer :
 - **Exportez** le personnage avant de supprimer
-- Changez la **Saison** pour archiver (S1 → Archive)
 - Gardez une copie du fichier JSON dans un autre dossier
+- Créez une sauvegarde avant toute opération de masse
 
 ### ➕ Récupération Accidentelle
 Si vous supprimez un personnage par erreur :
 1. Vérifiez la **Corbeille Windows** immédiatement
 2. Le fichier JSON peut être restauré depuis la corbeille
-3. Remettez-le dans `Characters/[Saison]/[Royaume]/`
+3. Remettez-le dans `Characters/S3/[Royaume]/`
 4. Redémarrez l'application pour le voir réapparaître
 
 > ⚠️ **Important** : Une fois la corbeille vidée, le personnage est perdu définitivement !
