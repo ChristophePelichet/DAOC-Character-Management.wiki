@@ -31,20 +31,6 @@ Willkommen zur offiziellen Dokumentation des **DAOC Character Manager**!
 
 ---
 
-## 📖 À Propos / About / Über
-
-**DAOC Character Manager** est un gestionnaire de personnages pour Dark Age of Camelot (DAOC).
-
-**Fonctionnalités principales** :
-- ✅ Gestion complète des personnages (création, édition, suppression)
-- 📥 Import depuis Eden Herald
-- 🛡️ Gestion des armures et résistances
-- 🏰 Rangs de royaume
-- 📊 Organisation par saison, serveur, royaume
-- 🌙 Thème clair/sombre
-- 🌍 Multilingue (FR/EN/DE)
-
----
 
 ## 🔗 Liens Utiles / Useful Links / Nützliche Links
 
