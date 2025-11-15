@@ -1,6 +1,8 @@
 # 📚 DAOC Character Manager - Documentation
 
-Bienvenue sur la documentation officielle du **DAOC Character Manager** !
+Bienvenue sur la documentation officielle du **DAOC Character Manager** !  
+Welcome to the official **DAOC Character Manager** documentation!  
+Willkommen zur offiziellen Dokumentation des **DAOC Character Manager**!
 
 ## 🌍 Langues Disponibles / Available Languages / Verfügbare Sprachen
 
