@@ -1,0 +1,285 @@
+================================================================================
+DAOC CHARACTER MANAGER - WIKI STRUCTURE
+================================================================================
+Version: 0.108
+Date: December 9, 2025
+Purpose: Complete help documentation structure for users
+Languages: FR (principal), EN (translation), DE (translation)
+Note: All wiki pages created in French first, then translated to English/German
+================================================================================
+
+NAVIGATION HIERARCHY
+================================================================================
+
+Home.md (Page d'accueil multi-langue)
+│
+├── Demarrage.md (Guide de démarrage rapide)
+├── Installation.md (Téléchargement et installation)
+└── Premiers-Pas.md (Tour de l'interface)
+
+
+================================================================================
+SECTIONS PRINCIPALES (Toutes en français)
+================================================================================
+
+1. 🏠 ACCUEIL & DÉMARRAGE
+   ├── Home.md                     [CREATE] - Page d'accueil principale
+   ├── Demarrage.md                [CREATE] - Guide de démarrage rapide
+   ├── Installation.md             [CREATE] - Téléchargement et installation
+   └── Premiers-Pas.md             [CREATE] - Tour de l'interface
+
+2. 🎮 GESTION DES PERSONNAGES
+   ├── Gestion-Personnages.md      [CREATE] - Vue d'ensemble
+   ├── Creer-Personnage.md         [CREATE] - Création manuelle
+   ├── Modifier-Personnage.md      [CREATE] - Édition stats, guilde, armure
+   ├── Supprimer-Personnage.md     [CREATE] - Suppression simple/multiple
+   ├── Liste-Personnages.md        [CREATE] - Navigation, filtres, tri
+   └── Details-Personnage.md       [CREATE] - Comprendre les données
+
+3. 📥 IMPORT & EXPORT
+   ├── Import-Export.md            [CREATE] - Vue d'ensemble
+   ├── Import-Eden.md              [CREATE] - Import depuis Eden Herald
+   ├── Import-Template.md          [CREATE] - Import templates (Zenkcraft, Loki)
+   ├── Export-Personnages.md       [CREATE] - Export JSON/CSV
+   └── Import-Masse.md             [CREATE] - Surveillance import en masse
+
+4. 🛡️ SYSTÈME D'ARMURERIE
+   ├── Armurerie-Vue.md            [CREATE] - Introduction système armurerie
+   ├── Gestion-Armures.md          [CREATE] - Créer/éditer sets d'armures
+   ├── Import-Template.md          [CREATE] - Import templates Zenkcraft/Loki
+   ├── Base-Items.md               [CREATE] - Parcourir items, prix, marchands
+   ├── Resistances.md              [CREATE] - Comprendre les résistances
+   └── Visualiseur-3D.md           [CREATE] - Prévisualisation visuelle
+
+5. ⚙️ PARAMÈTRES & CONFIGURATION
+   ├── Parametres.md               [CREATE] - Vue d'ensemble dialogue paramètres
+   ├── Parametres-General.md       [CREATE] - Chemins, langue, défauts
+   ├── Parametres-Themes.md        [CREATE] - Sélection thème, taille police
+   ├── Parametres-Demarrage.md     [CREATE] - Disclaimer, auto-backup
+   ├── Parametres-Eden.md          [CREATE] - Gestion cookies, scraping
+   ├── Parametres-Colonnes.md      [CREATE] - Visibilité colonnes, modes redim
+   ├── Parametres-Sauvegardes.md   [CREATE] - Config sauvegardes
+   └── Parametres-Armurerie.md     [CREATE] - Chemins armurerie, base données
+
+6. 💾 SYSTÈME DE SAUVEGARDE
+   ├── Sauvegardes-Vue.md          [CREATE] - Vue d'ensemble système
+   ├── Sauvegarde-Personnages.md   [CREATE] - Sauvegarde personnages
+   ├── Sauvegarde-Cookies.md       [CREATE] - Sauvegarde cookies
+   ├── Sauvegarde-Armures.md       [CREATE] - Sauvegarde armures
+   └── Restauration.md             [CREATE] - Restaurer depuis sauvegarde
+
+7. 🌐 INTÉGRATION EDEN HERALD
+   ├── Eden-Vue.md                 [CREATE] - Système Eden Herald
+   ├── Eden-Connexion.md           [CREATE] - Se connecter à Eden
+   ├── Eden-Import.md              [CREATE] - Importer personnages
+   └── Eden-Problemes.md           [CREATE] - Problèmes Eden courants
+
+8. 📊 GESTION DES DONNÉES
+   ├── Donnees-Vue.md              [CREATE] - Structure des données
+   ├── Migration-Donnees.md        [CREATE] - Migration dossiers
+   ├── Export-Donnees.md           [CREATE] - Export CSV/JSON
+   └── Sauvegarde-Donnees.md       [CREATE] - Stratégies sauvegarde manuelle
+
+9. 🎨 PERSONNALISATION
+   ├── Themes.md                   [CREATE] - Système de thèmes
+   ├── Colonnes.md                 [CREATE] - Configuration colonnes
+   ├── Langue.md                   [CREATE] - Support multi-langue
+   └── Interface.md                [CREATE] - Personnalisation UI
+
+10. 🔧 DÉPANNAGE
+    ├── Problemes-Courants.md      [CREATE] - FAQ et problèmes courants
+    ├── Logs.md                    [CREATE] - Comprendre les fichiers log
+    ├── Mode-Debug.md              [CREATE] - Activer mode debug
+    ├── Problemes-Eden.md          [CREATE] - Problèmes connexion Eden
+    └── Messages-Erreur.md         [CREATE] - Explications erreurs
+
+11. 🏆 RÉFÉRENCE DAOC
+    ├── Royaumes.md                [CREATE] - Albion, Hibernia, Midgard
+    ├── Classes.md                 [CREATE] - Liste des classes
+    ├── Races.md                   [CREATE] - Liste des races
+    ├── Rangs-Royaume.md           [CREATE] - Système RR
+    └── Statistiques.md            [CREATE] - Stats personnage
+
+12. 📚 FONCTIONNALITÉS AVANCÉES
+    ├── Raccourcis-Clavier.md      [CREATE] - Tous les raccourcis
+    ├── Menu-Contextuel.md         [CREATE] - Options clic-droit
+    ├── Filtres.md                 [CREATE] - Recherche et filtres
+    └── SuperAdmin.md              [CREATE] - Outils SuperAdmin
+
+13. ℹ️ À PROPOS & AIDE
+    ├── A-Propos.md                [CREATE] - Dialogue à propos
+    ├── Licence.md                 [CREATE] - Licence MIT
+    ├── Credits.md                 [CREATE] - Contributeurs
+    └── Historique.md              [CREATE] - Historique versions
+
+
+================================================================================
+CROSS-REFERENCES & NAVIGATION
+================================================================================
+
+Each page should include:
+  - Breadcrumb navigation (Home > Section > Current Page)
+  - Related pages links at bottom
+  - "See also" sections for related topics
+  - Table of contents for long pages (>50 lines)
+
+Example Navigation Footer:
+---
+📚 **Related Pages:**
+- [Settings Overview](FR-Settings)
+- [Backup Characters](FR-Backup-Characters)
+- [Eden Import](FR-Eden-Import)
+
+🏠 [Back to Home](FR-Home) • [All Topics](FR-All-Topics)
+---
+
+
+================================================================================
+SPECIAL PAGES
+================================================================================
+
+FR-All-Topics.md         [NEW] - Complete alphabetical index
+FR-Search.md             [NEW] - Search tips and keywords
+FR-FAQ.md                [NEW] - Frequently asked questions
+FR-Glossary.md           [NEW] - DAOC terminology (RR, Herald, etc.)
+FR-Release-Notes.md      [NEW] - What's new in v0.108
+
+
+================================================================================
+EXISTING FILES STATUS
+================================================================================
+
+[EXISTS] - Already created, may need updates:
+  ✅ Home.md
+  ✅ FR-Home.md
+  ✅ FR-Create-Character.md
+  ✅ FR-Edit-Character.md
+  ✅ FR-Delete-Character.md
+  ✅ FR-Settings.md
+  ✅ FR-Backup.md
+
+[NEW] - To be created (57 new files for FR)
+[TRANSLATE] - After FR completion, create EN-* and DE-* versions (114+ files)
+
+
+================================================================================
+ORDRE DE PRIORITÉ (Séquence de création)
+================================================================================
+
+PHASE 1 - ESSENTIEL (Parcours utilisateur de base complet)
+  1. Home.md
+  2. Demarrage.md
+  3. Installation.md
+  4. Premiers-Pas.md
+
+PHASE 2 - FONCTIONNALITÉS PRINCIPALES
+  5. Gestion-Personnages.md
+  6. Creer-Personnage.md
+  7. Modifier-Personnage.md
+  8. Supprimer-Personnage.md
+  9. Parametres.md
+  10. Sauvegardes-Vue.md
+
+PHASE 3 - AVANCÉ (Utilisateurs avancés)
+  11. Armurerie-Vue.md
+  12. Import-Eden.md
+  13. Import-Template.md
+  14. Base-Items.md
+  15. SuperAdmin.md
+
+PHASE 4 - RÉFÉRENCE (Données de jeu)
+  16. Royaumes.md
+  17. Classes.md
+  18. Races.md
+  19. Rangs-Royaume.md
+  20. Statistiques.md
+
+PHASE 5 - SUPPORT (Dépannage)
+  21. Problemes-Courants.md
+  22. Problemes-Eden.md
+  23. Messages-Erreur.md
+  24. Logs.md
+  25. Mode-Debug.md
+
+PHASE 6 - FINITION (Nice to have)
+  26. Raccourcis-Clavier.md
+  27. Menu-Contextuel.md
+  28. Themes.md
+  29. A-Propos.md
+  30. Credits.md
+
+
+================================================================================
+STRUCTURE DE CONTENU (Template standard)
+================================================================================
+
+Chaque page wiki doit suivre cette structure :
+
+---
+# 📘 [Titre de la Page]
+
+> **Navigation** : [Accueil](Home) • [Section](Section) • **Page Actuelle**
+
+---
+
+## 📋 Table des Matières
+
+1. [Introduction](#introduction)
+2. [Section Principale 1](#section-principale-1)
+3. [Section Principale 2](#section-principale-2)
+...
+
+---
+
+## 🎯 Introduction
+
+Vue d'ensemble du sujet (2-3 paragraphes)
+
+---
+
+## [Sections de Contenu Principal]
+
+Utiliser :
+- ✅ Emoji pour hiérarchie visuelle
+- 💡 Astuces et bonnes pratiques
+- ⚠️ Avertissements et notes importantes
+- 📸 Captures d'écran si pertinent
+- 🔗 Liens vers pages connexes
+- Blocs de code pour chemins/commandes
+- Tableaux pour données structurées
+- Étapes numérotées pour procédures
+- Puces pour listes
+
+---
+
+## 📚 Pages Connexes
+
+- [Sujet Connexe 1](Page-Connexe-1)
+- [Sujet Connexe 2](Page-Connexe-2)
+- [Sujet Connexe 3](Page-Connexe-3)
+
+---
+
+🏠 [Retour à l'Accueil](Home)
+
+**Dernière Mise à Jour** : [Date]
+**Version** : 0.108
+---
+
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Review this structure with user
+2. Prioritize which sections to create first
+3. Create template files for each section
+4. Populate with content progressively
+5. Add screenshots and examples
+6. Translate to EN and DE
+7. Link from application Help menu
+
+
+================================================================================
+END OF STRUCTURE DOCUMENT
+================================================================================
