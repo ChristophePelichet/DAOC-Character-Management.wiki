@@ -4,8 +4,8 @@ DAOC CHARACTER MANAGER - WIKI STRUCTURE
 Version: 0.108
 Date: December 9, 2025
 Purpose: Complete help documentation structure for users
-Languages: FR (principal), EN (translation), DE (translation)
-Note: All wiki pages created in French first, then translated to English/German
+Languages: FR (principal), EN (translation)
+Note: All wiki pages created in French first, then translated to English
 ================================================================================
 
 NAVIGATION HIERARCHY
